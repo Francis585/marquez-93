@@ -93,29 +93,36 @@ p{margin:0}
 /* ---------- hero ---------- */
 .hero{position:relative;min-height:100svh;display:grid;grid-template-rows:1fr auto;overflow:hidden;background:#070708}
 .hero-media{position:absolute;inset:0;z-index:0}
-.hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 42%;filter:contrast(1.04) brightness(1.12) saturate(1.08)}
+@media(min-width:901px){
+  .hero-media{left:auto;right:0;width:57%}
+  .hero-media img{transform:none;object-position:58% 40%}
+}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 42%;filter:contrast(1.04) brightness(1.1) saturate(1.08)}
 .hero-media picture{display:block;width:100%;height:100%}
 .hero-media::after{
   content:"";position:absolute;inset:0;
   background:
-    linear-gradient(90deg,rgba(8,8,9,.90) 0%,rgba(8,8,9,.84) 22%,rgba(8,8,9,.62) 34%,rgba(8,8,9,.26) 44%,rgba(8,8,9,.03) 54%,rgba(8,8,9,0) 62%),
+    linear-gradient(90deg,#0A0A0B 0%,rgba(10,10,11,.94) 7%,rgba(10,10,11,.6) 16%,rgba(10,10,11,.2) 27%,rgba(10,10,11,0) 40%),
     linear-gradient(180deg,rgba(8,8,9,.45) 0%,rgba(8,8,9,0) 18%,rgba(8,8,9,0) 72%,rgba(8,8,9,.6) 92%,#0A0A0B 100%);
 }
 .hero-ghost{
-  position:absolute;z-index:1;right:2.6%;top:17%;pointer-events:none;
-  font-family:var(--display);font-size:clamp(150px,21vw,330px);line-height:.82;
+  position:absolute;z-index:1;right:2.2%;top:12%;pointer-events:none;
+  font-family:var(--display);font-size:clamp(140px,15vw,250px);line-height:.82;
   color:transparent;-webkit-text-stroke:3px rgba(229,64,30,.92);
   letter-spacing:.03em;user-select:none;
   filter:drop-shadow(0 2px 24px rgba(0,0,0,.35));
 }
 @media(min-width:1500px){ .hero-ghost{-webkit-text-stroke-width:3.5px} }
 .hero-inner{position:relative;z-index:2;padding-block:clamp(80px,11vh,120px) clamp(20px,3vh,36px);display:flex;flex-direction:column;justify-content:center;gap:0}
+@media(min-width:901px){
+  .hero-inner{max-width:calc(43% + var(--gut));margin-inline:0;padding-right:0}
+}
 .hero-eyebrow{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-bottom:clamp(14px,2.4vh,26px);max-width:34ch}
 .hero-eyebrow i{display:block;width:38px;height:1px;background:var(--accent)}
 .hero-eyebrow span{font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#BDB7AC;text-shadow:0 1px 2px rgba(0,0,0,.9),0 2px 16px rgba(0,0,0,.8)}
-h1.hero-title{font-family:var(--display);font-size:clamp(46px,8.2vw,132px);line-height:1.22;letter-spacing:-.015em;text-transform:uppercase;text-wrap:balance;text-shadow:0 2px 4px rgba(0,0,0,.55),0 6px 40px rgba(0,0,0,.5)}
-h1.hero-title em{font-style:normal;display:block;color:transparent;-webkit-text-stroke:1.5px var(--paper)}
-@media(min-width:900px){ h1.hero-title em{-webkit-text-stroke:2px var(--paper)} }
+h1.hero-title{font-family:var(--display);font-size:clamp(44px,7.4vw,118px);line-height:1.22;letter-spacing:-.015em;text-transform:uppercase;text-wrap:balance;text-shadow:0 2px 4px rgba(0,0,0,.55),0 6px 40px rgba(0,0,0,.5)}
+h1.hero-title em{font-style:normal;display:block;color:var(--paper);-webkit-text-stroke:0;filter:drop-shadow(0 3px 10px rgba(0,0,0,.8))}
+@media(min-width:900px){ h1.hero-title em{-webkit-text-stroke:0} }
 .hero-lead{max-width:37ch;font-size:clamp(15px,1.5vw,18px);color:#DDD8CE;line-height:1.55;margin-top:clamp(16px,2.4vh,26px);text-shadow:0 1px 2px rgba(0,0,0,.9),0 2px 22px rgba(0,0,0,.8)}
 .hero-lead strong{color:var(--paper);font-weight:600}
 .hero-badge{display:inline-flex;align-items:center;gap:9px;margin-top:clamp(18px,3vh,30px);padding:8px 14px 8px 11px;border:1px solid var(--line);border-radius:100px;text-decoration:none;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);transition:border-color .25s,color .25s,background .25s}
@@ -346,12 +353,10 @@ footer{position:relative;padding-block:clamp(56px,9vw,110px) 40px;border-top:1px
 .shot.w4{grid-column:span 4}
 .shot.w6{grid-column:span 6}
 .shot.w8{grid-column:span 8}
-.shot button{all:unset;cursor:zoom-in;position:relative;display:block;width:100%;overflow:hidden;background:var(--bg-3)}
+.shot button{all:unset;cursor:pointer;position:relative;display:block;width:100%;overflow:hidden;background:var(--bg-3)}
 .shot button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 .shot img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.8,.2,1),filter .5s;filter:saturate(.92)}
 .shot button:hover img{transform:scale(1.045);filter:saturate(1.03)}
-.shot .zoom{position:absolute;right:10px;bottom:10px;font-family:var(--mono);font-size:8.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--paper);background:rgba(8,8,9,.85);border:1px solid var(--line);padding:6px 10px;opacity:0;transform:translateY(5px);transition:opacity .35s,transform .35s;pointer-events:none}
-.shot button:hover .zoom,.shot button:focus-visible .zoom{opacity:1;transform:none}
 .shot figcaption{padding:12px 14px 13px;border-top:1px solid var(--line-soft);display:flex;flex-direction:column;gap:5px;background:#0B0B0D}
 .shot .where{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--paper);display:flex;gap:9px;align-items:baseline}
 .shot .where b{color:var(--accent);font-weight:500;font-variant-numeric:tabular-nums}
@@ -426,7 +431,6 @@ html.js .reveal.d3{transition-delay:.24s}
   background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MjAiIGhlaWdodD0iMjYwIiB2aWV3Qm94PSIwIDAgNDIwIDI2MCI+CjxnIGZpbGw9IiNGMkVGRTgiIGZpbGwtb3BhY2l0eT0iMC41NSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIyNSIgbGV0dGVyLXNwYWNpbmc9IjIiPgo8ZyB0cmFuc2Zvcm09InJvdGF0ZSgtMjQgMjEwIDEzMCkiPgo8dGV4dCB4PSItNDAiIHk9IjUwIj7CqSBGSCDCtyBNQVJRVUVaOTM8L3RleHQ+Cjx0ZXh0IHg9IjcwIiB5PSIxNDAiPsKpIEZIIMK3IE1BUlFVRVo5MzwvdGV4dD4KPHRleHQgeD0iLTIwIiB5PSIyMzAiPsKpIEZIIMK3IE1BUlFVRVo5MzwvdGV4dD4KPC9nPgo8L2c+Cjwvc3ZnPg==");background-repeat:repeat;background-size:420px 260px;
   opacity:.04;
 }
-.shot .zoom{z-index:2}
 .hero-media .wm-layer{opacity:.035}
 .final .wrap{z-index:3}
 @media(max-width:900px){
@@ -936,7 +940,7 @@ html.js .reveal.d3{transition-delay:.24s}
       <figure class="shot w8 ar1610" data-i="0">
         <button type="button" aria-label="Ver el detalle de la foto: GP de Alemania, 2026">
           <img src="assets/img/parrilla26-1600.jpg" srcset="assets/img/parrilla26-800.jpg 800w, assets/img/parrilla26-1600.jpg 1600w" sizes="(max-width:760px) 100vw, 58vw" alt="Marc Márquez en la parrilla del Gran Premio de Alemania de 2026" loading="lazy">
-          <span class="zoom">Ver detalle</span>
+          
         </button>
         <figcaption>
           <span class="where"><b>2026</b> GP de Alemania</span>
@@ -947,7 +951,7 @@ html.js .reveal.d3{transition-delay:.24s}
       <figure class="shot w4 ar45" data-i="1">
         <button type="button" aria-label="Ver el detalle de la foto: GP de Francia, 2023">
           <img src="assets/img/lemans23-1600.jpg" srcset="assets/img/lemans23-800.jpg 800w, assets/img/lemans23-1600.jpg 1600w" sizes="(max-width:760px) 100vw, 40vw" alt="Marc Márquez con el mono del Repsol Honda en el Gran Premio de Francia de 2023" loading="lazy">
-          <span class="zoom">Ver detalle</span>
+          
         </button>
         <figcaption>
           <span class="where"><b>2023</b> GP de Francia</span>
@@ -958,7 +962,7 @@ html.js .reveal.d3{transition-delay:.24s}
       <figure class="shot w4 ar11" data-i="2">
         <button type="button" aria-label="Ver el detalle de la foto: GP de Austria, 2026">
           <img src="assets/img/austria2-1600.jpg" srcset="assets/img/austria2-800.jpg 800w, assets/img/austria2-1600.jpg 1600w" sizes="(max-width:760px) 48vw, 30vw" alt="Marc Márquez inclinando la Ducati en el Gran Premio de Austria de 2026" loading="lazy">
-          <span class="zoom">Ver detalle</span>
+          
         </button>
         <figcaption>
           <span class="where"><b>2026</b> GP de Austria</span>
@@ -969,7 +973,7 @@ html.js .reveal.d3{transition-delay:.24s}
       <figure class="shot w4 ar11" data-i="3">
         <button type="button" aria-label="Ver el detalle de la foto: GP de las Américas, 2014">
           <img src="assets/img/austin14-1600.jpg" srcset="assets/img/austin14-800.jpg 800w, assets/img/austin14-1600.jpg 1600w" sizes="(max-width:760px) 48vw, 30vw" alt="Marc Márquez celebrando en el podio del Gran Premio de las Américas de 2014" loading="lazy">
-          <span class="zoom">Ver detalle</span>
+          
         </button>
         <figcaption>
           <span class="where"><b>2014</b> GP de las Américas</span>
@@ -980,7 +984,7 @@ html.js .reveal.d3{transition-delay:.24s}
       <figure class="shot w4 ar11" data-i="4">
         <button type="button" aria-label="Ver el detalle de la foto: GP de Italia, 2014">
           <img src="assets/img/mugello14-1600.jpg" srcset="assets/img/mugello14-800.jpg 800w, assets/img/mugello14-1600.jpg 1600w" sizes="(max-width:760px) 48vw, 30vw" alt="Marc Márquez saltando de alegría en el podio del Gran Premio de Italia de 2014" loading="lazy">
-          <span class="zoom">Ver detalle</span>
+          
         </button>
         <figcaption>
           <span class="where"><b>2014</b> GP de Italia</span>
@@ -991,7 +995,7 @@ html.js .reveal.d3{transition-delay:.24s}
       <figure class="shot w5 ar87" data-i="5">
         <button type="button" aria-label="Ver el detalle de la foto: GP de Alemania, 2019">
           <img src="assets/img/sachsen19-1600.jpg" srcset="assets/img/sachsen19-800.jpg 800w, assets/img/sachsen19-1600.jpg 1600w" sizes="(max-width:760px) 100vw, 40vw" alt="Marc Márquez abrazando a su hermano Álex en el parque cerrado del Gran Premio de Alemania de 2019" loading="lazy">
-          <span class="zoom">Ver detalle</span>
+          
         </button>
         <figcaption>
           <span class="where"><b>2019</b> GP de Alemania</span>
@@ -1002,7 +1006,7 @@ html.js .reveal.d3{transition-delay:.24s}
       <figure class="shot w7 ar1610" data-i="6">
         <button type="button" aria-label="Ver el detalle de la foto: GP de Aragón, 2025">
           <img src="assets/img/aragon25-1600.jpg" srcset="assets/img/aragon25-800.jpg 800w, assets/img/aragon25-1600.jpg 1600w" sizes="(max-width:760px) 100vw, 58vw" alt="Álex Márquez por delante de Marc Márquez en el Gran Premio de Aragón de 2025" loading="lazy">
-          <span class="zoom">Ver detalle</span>
+          
         </button>
         <figcaption>
           <span class="where"><b>2025</b> GP de Aragón</span>
@@ -1013,7 +1017,7 @@ html.js .reveal.d3{transition-delay:.24s}
       <figure class="shot w4 ar11" data-i="7">
         <button type="button" aria-label="Ver el detalle de la foto: GP de Malasia, 2024">
           <img src="assets/img/gresini24-1600.jpg" srcset="assets/img/gresini24-800.jpg 800w, assets/img/gresini24-1600.jpg 1600w" sizes="(max-width:760px) 48vw, 30vw" alt="Marc Márquez con la Ducati del Gresini Racing en el Gran Premio de Malasia de 2024" loading="lazy">
-          <span class="zoom">Ver detalle</span>
+          
         </button>
         <figcaption>
           <span class="where"><b>2024</b> GP de Malasia</span>
@@ -1024,7 +1028,7 @@ html.js .reveal.d3{transition-delay:.24s}
       <figure class="shot w4 ar11" data-i="8">
         <button type="button" aria-label="Ver el detalle de la foto: MotorLand, 2011">
           <img src="assets/img/moto2-1600.jpg" srcset="assets/img/moto2-800.jpg 800w, assets/img/moto2-1600.jpg 1600w" sizes="(max-width:760px) 48vw, 30vw" alt="Marc Márquez con la moto de Moto2 en MotorLand" loading="lazy">
-          <span class="zoom">Ver detalle</span>
+          
         </button>
         <figcaption>
           <span class="where"><b>2011</b> MotorLand</span>
@@ -1035,7 +1039,7 @@ html.js .reveal.d3{transition-delay:.24s}
       <figure class="shot w4 ar11" data-i="9">
         <button type="button" aria-label="Ver el detalle de la foto: Con Ducati, 2025">
           <img src="assets/img/ducati_box-1600.jpg" srcset="assets/img/ducati_box-800.jpg 800w, assets/img/ducati_box-1600.jpg 1600w" sizes="(max-width:760px) 48vw, 30vw" alt="Marc Márquez junto a Claudio Domenicali y Pecco Bagnaia en el box de Ducati" loading="lazy">
-          <span class="zoom">Ver detalle</span>
+          
         </button>
         <figcaption>
           <span class="where"><b>2025</b> Con Ducati</span>
