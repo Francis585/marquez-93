@@ -102,16 +102,18 @@ p{margin:0}
     linear-gradient(180deg,rgba(8,8,9,.45) 0%,rgba(8,8,9,0) 18%,rgba(8,8,9,0) 72%,rgba(8,8,9,.6) 92%,#0A0A0B 100%);
 }
 .hero-ghost{
-  position:absolute;z-index:1;right:2.4%;top:9%;pointer-events:none;
-  font-family:var(--display);font-size:min(18vw,22vh);line-height:.74;
-  color:#E5401E;opacity:.88;
-  letter-spacing:-.02em;user-select:none;
+  position:absolute;z-index:1;right:2.6%;top:17%;pointer-events:none;
+  font-family:var(--display);font-size:clamp(150px,21vw,330px);line-height:.82;
+  color:transparent;-webkit-text-stroke:3px rgba(229,64,30,.92);
+  letter-spacing:.03em;user-select:none;
+  filter:drop-shadow(0 2px 24px rgba(0,0,0,.35));
 }
+@media(min-width:1500px){ .hero-ghost{-webkit-text-stroke-width:3.5px} }
 .hero-inner{position:relative;z-index:2;padding-block:clamp(80px,11vh,120px) clamp(20px,3vh,36px);display:flex;flex-direction:column;justify-content:center;gap:0}
 .hero-eyebrow{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-bottom:clamp(14px,2.4vh,26px);max-width:34ch}
 .hero-eyebrow i{display:block;width:38px;height:1px;background:var(--accent)}
 .hero-eyebrow span{font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#BDB7AC;text-shadow:0 1px 2px rgba(0,0,0,.9),0 2px 16px rgba(0,0,0,.8)}
-h1.hero-title{font-family:var(--display);font-size:clamp(44px,7.4vw,116px);line-height:1.22;letter-spacing:-.015em;text-transform:uppercase;text-wrap:balance}
+h1.hero-title{font-family:var(--display);font-size:clamp(46px,8.2vw,132px);line-height:1.22;letter-spacing:-.015em;text-transform:uppercase;text-wrap:balance}
 h1.hero-title em{font-style:normal;display:block;color:transparent;-webkit-text-stroke:1.5px var(--paper)}
 @media(min-width:900px){ h1.hero-title em{-webkit-text-stroke:2px var(--paper)} }
 .hero-lead{max-width:37ch;font-size:clamp(15px,1.5vw,18px);color:#DDD8CE;line-height:1.55;margin-top:clamp(16px,2.4vh,26px);text-shadow:0 1px 2px rgba(0,0,0,.9),0 2px 22px rgba(0,0,0,.8)}
