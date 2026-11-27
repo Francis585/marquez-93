@@ -1,11 +1,15 @@
 <!DOCTYPE html>
-<html lang="es" class="no-js">
+<!-- marquez-93 · obra de Francisco Hernández Martín · huella a99c133023af -->
+<html lang="es" class="no-js" data-autor="Francisco Hernández Martín" data-demo="marquez-93">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Marc Márquez · 93 — El archivo de una leyenda</title>
 <meta name="description" content="Archivo definitivo de Marc Márquez: 19 temporadas, 10 títulos del mundo, 106 victorias y todos los récords de una carrera irrepetible. Cervera, 1993 — Cheste, 2026.">
 <meta name="theme-color" content="#0A0A0B">
+<meta name="author" content="Francisco Hernández Martín">
+<link rel="author" href="https://github.com/Francis585">
+<meta name="dcterms.rights" content="© 2026 Francisco Hernández Martín">
 <meta property="og:title" content="Marc Márquez · 93 — El archivo de una leyenda">
 <meta property="og:description" content="19 temporadas. 10 títulos. 106 victorias. El archivo cerrado del piloto que cambió el motociclismo.">
 <meta property="og:type" content="website">
@@ -408,6 +412,25 @@ html.js .reveal.d3{transition-delay:.24s}
   .bar-fill{transition:none}
   *{scroll-behavior:auto!important}
 }
+
+.wm-layer{
+  position:absolute;inset:0 0 0 44%;pointer-events:none;z-index:1;
+  background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MjAiIGhlaWdodD0iMjYwIiB2aWV3Qm94PSIwIDAgNDIwIDI2MCI+CjxnIGZpbGw9IiNGMkVGRTgiIGZpbGwtb3BhY2l0eT0iMC41NSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIyNSIgbGV0dGVyLXNwYWNpbmc9IjIiPgo8ZyB0cmFuc2Zvcm09InJvdGF0ZSgtMjQgMjEwIDEzMCkiPgo8dGV4dCB4PSItNDAiIHk9IjUwIj7CqSBGSCDCtyBNQVJRVUVaOTM8L3RleHQ+Cjx0ZXh0IHg9IjcwIiB5PSIxNDAiPsKpIEZIIMK3IE1BUlFVRVo5MzwvdGV4dD4KPHRleHQgeD0iLTIwIiB5PSIyMzAiPsKpIEZIIMK3IE1BUlFVRVo5MzwvdGV4dD4KPC9nPgo8L2c+Cjwvc3ZnPg==");background-repeat:repeat;background-size:420px 260px;
+  opacity:.09;
+}
+.shot button::after{
+  content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MjAiIGhlaWdodD0iMjYwIiB2aWV3Qm94PSIwIDAgNDIwIDI2MCI+CjxnIGZpbGw9IiNGMkVGRTgiIGZpbGwtb3BhY2l0eT0iMC41NSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIyNSIgbGV0dGVyLXNwYWNpbmc9IjIiPgo8ZyB0cmFuc2Zvcm09InJvdGF0ZSgtMjQgMjEwIDEzMCkiPgo8dGV4dCB4PSItNDAiIHk9IjUwIj7CqSBGSCDCtyBNQVJRVUVaOTM8L3RleHQ+Cjx0ZXh0IHg9IjcwIiB5PSIxNDAiPsKpIEZIIMK3IE1BUlFVRVo5MzwvdGV4dD4KPHRleHQgeD0iLTIwIiB5PSIyMzAiPsKpIEZIIMK3IE1BUlFVRVo5MzwvdGV4dD4KPC9nPgo8L2c+Cjwvc3ZnPg==");background-repeat:repeat;background-size:420px 260px;
+  opacity:.09;
+}
+.shot .zoom{z-index:2}
+.final .wm-layer{inset:0;z-index:1;opacity:.06}
+.hero-media .wm-layer{opacity:.055}
+.final .wrap{z-index:3}
+@media(max-width:900px){
+  .wm-layer{inset:0;opacity:.05}
+}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 </style>
 </head>
 <body>
@@ -426,6 +449,7 @@ html.js .reveal.d3{transition-delay:.24s}
 
 <header class="hero" id="top">
   <div class="hero-media">
+    <div class="wm-layer" aria-hidden="true"></div>
     <picture>
       <source media="(max-width:900px)" srcset="assets/img/espana26-800.jpg 800w, assets/img/espana26-1600.jpg 1600w" sizes="100vw">
       <img src="assets/img/austria2-1600.jpg"
@@ -879,6 +903,7 @@ html.js .reveal.d3{transition-delay:.24s}
 
 <!-- 06 · ÚLTIMO BAILE -->
 <section class="final" id="ultimo">
+  <div class="wm-layer" aria-hidden="true"></div>
   <img src="assets/img/parrilla26-1600.jpg"
        srcset="assets/img/parrilla26-800.jpg 800w, assets/img/parrilla26-1600.jpg 1600w"
        sizes="100vw" alt="Marc Márquez en la parrilla de salida del Gran Premio de Alemania de 2026" loading="lazy">
@@ -1078,9 +1103,12 @@ html.js .reveal.d3{transition-delay:.24s}
       <p>93 · MM93 · Sitio de homenaje no oficial</p>
     </div>
 
-    <p class="credits">
+
+        <p class="credits">
       Fotografías: Lukas Raich, Denkmit, René 2782, Liauzh, Alberto-g-rovi (CC BY-SA 4.0 / 3.0), Box Repsol (CC BY 2.0) y TeamEG00 (dominio público), vía Wikimedia Commons. Textos y estadísticas elaborados a partir de Wikipedia y de los datos oficiales del Campeonato del Mundo de Motociclismo. Este sitio no está afiliado a Marc Márquez, al Ducati Lenovo Team, a Dorna Sports ni a MotoGP.
     </p>
+
+    <p class="sr-only">© 2026 Francisco Hernández Martín. Diseño, textos y desarrollo propios. Sitio de homenaje no oficial.</p>
   </div>
 </footer>
 

@@ -1,0 +1,25 @@
+LICENCIA — Marc Márquez · 93 (marquez-93)
+=========================================
+
+© 2026 Francisco Hernández Martín.
+Sitio, diseño, maquetación, textos y código: Francisco Hernández Martín.
+Contacto: https://github.com/Francis585
+
+Se permite:
+  · Enlazar a la web y citarla con atribución al autor.
+  · Compartir capturas para comentarla o recomendarla, indicando la fuente.
+
+No se permite:
+  · Copiar el código, el diseño o los textos y presentarlos como propios.
+  · Reutilizar el proyecto, total o parcialmente, sin atribución.
+  · Suprimir o alterar los avisos de autoría del sitio.
+
+Fotografías
+-----------
+Las imágenes proceden de Wikimedia Commons y pertenecen a sus autores:
+Lukas Raich, Denkmit, René 2782, Liauzh, Alberto-g-rovi (CC BY-SA 4.0 / 3.0),
+Box Repsol (CC BY 2.0) y TeamEG00 (dominio público).
+Cada pie de foto indica autor y licencia junto a la imagen.
+
+Este es un sitio de homenaje no oficial, sin ánimo comercial. No está afiliado
+a Marc Márquez, al Ducati Lenovo Team, a Dorna Sports ni a MotoGP.
