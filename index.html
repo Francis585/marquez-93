@@ -155,7 +155,8 @@ section[id],header[id]{scroll-margin-top:64px}
 .sec{padding-block:clamp(64px,10vw,132px)}
 .sec-head{display:grid;grid-template-columns:auto 1fr;gap:clamp(16px,3vw,40px);align-items:start;margin-bottom:clamp(36px,6vw,72px)}
 .sec-num{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--accent);padding-top:12px}
-.sec-head h2{font-family:var(--display);font-size:clamp(30px,5vw,68px);line-height:1.16;text-transform:uppercase;letter-spacing:-.01em}
+.sec-head h2{font-family:var(--display);font-size:clamp(30px,5vw,68px);line-height:1.2;text-transform:uppercase;letter-spacing:-.01em}
+.sec-head h2.wide{line-height:1.34}
 .sec-head .kicker{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);margin-bottom:14px}
 .sec-head p{max-width:56ch;color:var(--muted);margin-top:18px;font-size:16px}
 
@@ -166,7 +167,7 @@ section[id],header[id]{scroll-margin-top:64px}
 .farewell-text .big b{color:var(--accent);font-weight:600}
 .farewell-text p:not(.big){color:var(--muted);max-width:60ch}
 .pull{margin-top:clamp(28px,4vw,46px);padding-left:22px;border-left:2px solid var(--accent)}
-.pull q{display:block;font-family:var(--display);font-size:clamp(25px,3.4vw,42px);line-height:1.16;text-transform:uppercase;quotes:"«" "»"}
+.pull q{display:block;font-family:var(--display);font-size:clamp(25px,3.4vw,42px);line-height:1.2;text-transform:uppercase;quotes:"«" "»"}
 .pull cite{display:block;margin-top:14px;font-style:normal;font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
 .portrait{position:relative}
 .portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 22%;border:1px solid var(--line)}
@@ -183,7 +184,7 @@ section[id],header[id]{scroll-margin-top:64px}
 .tl-item.is-champ::before{background:var(--gold);border-color:var(--gold)}
 .tl-item.is-final::before{background:var(--accent);border-color:var(--accent);box-shadow:0 0 0 4px rgba(229,64,30,.18)}
 .tl-item:hover::before{transform:scale(1.35)}
-.tl-body h3{font-family:var(--display);font-size:clamp(21px,2.4vw,30px);line-height:1.05;text-transform:uppercase;letter-spacing:.005em}
+.tl-body h3{font-family:var(--display);font-size:clamp(21px,2.4vw,30px);line-height:1.18;text-transform:uppercase;letter-spacing:.005em}
 .tl-body p{margin-top:8px;color:var(--muted);max-width:62ch;font-size:15.5px}
 .tl-meta{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}
 .chip{font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);border:1px solid var(--line-soft);padding:4px 9px;border-radius:2px}
@@ -290,7 +291,7 @@ table.seasons tr.champ td.pos{color:var(--gold)}
 .final::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,11,.94) 0%,rgba(10,10,11,.72) 38%,rgba(10,10,11,.25) 72%,rgba(10,10,11,.55) 100%),linear-gradient(180deg,rgba(10,10,11,.75) 0%,rgba(10,10,11,.2) 34%,rgba(10,10,11,.94) 86%,#0A0A0B 100%)}
 .final .wrap{position:relative;z-index:2;padding-block:clamp(48px,7vw,90px);width:100%}
 .final .mono{margin-bottom:18px;color:#E6E1D6}
-.final h2{font-family:var(--display);font-size:clamp(28px,4.7vw,68px);line-height:1.26;text-transform:uppercase;letter-spacing:-.015em;max-width:22ch}
+.final h2{font-family:var(--display);font-size:clamp(28px,4.7vw,68px);line-height:1.3;text-transform:uppercase;letter-spacing:-.015em;max-width:22ch}
 .final h2 em{font-style:normal;color:var(--accent)}
 .final-row{margin-top:clamp(24px,4vw,40px);display:flex;flex-wrap:wrap;gap:clamp(24px,5vw,64px);border-top:1px solid var(--line);padding-top:22px}
 .final-row div span{display:block;font-family:var(--mono);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#B5AFA4;margin-bottom:7px}
@@ -375,7 +376,7 @@ footer{position:relative;padding-block:clamp(56px,9vw,110px) 40px;border-top:1px
 .lb-media img{width:100%;height:100%;max-height:88svh;object-fit:contain}
 .lb-info{padding:clamp(18px,2.6vw,34px);display:flex;flex-direction:column;overflow-y:auto;min-height:0}
 .lb-yr{font-family:var(--display);font-size:clamp(38px,4.6vw,60px);line-height:.9;color:var(--accent);font-variant-numeric:tabular-nums}
-.lb-info h3{font-family:var(--display);font-size:clamp(21px,2.4vw,32px);line-height:1.08;text-transform:uppercase;margin-top:8px}
+.lb-info h3{font-family:var(--display);font-size:clamp(21px,2.4vw,32px);line-height:1.2;text-transform:uppercase;margin-top:8px}
 .lb-circ{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-top:10px}
 .lb-rows{margin-top:20px;border-top:1px solid var(--line);display:flex;flex-direction:column}
 .lb-rows div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line-soft)}
@@ -695,7 +696,7 @@ html.js .reveal.d3{transition-delay:.24s}
       <div class="sec-num">03 / Palmarés</div>
       <div>
         <span class="kicker">2010 — 2026</span>
-        <h2>Diez coronas<br>en tres categorías</h2>
+        <h2 class="wide">Diez coronas<br>en tres categorías</h2>
         <p>Un título de 125cc, uno de Moto2 y ocho de MotoGP. Solo Giacomo Agostini ha ganado tantas veces en la categoría reina.</p>
       </div>
     </div>
@@ -878,7 +879,7 @@ html.js .reveal.d3{transition-delay:.24s}
       <div class="sec-num">05 / Récords</div>
       <div>
         <span class="kicker">El expediente de los récords</span>
-        <h2>Lo que nadie<br>había hecho</h2>
+        <h2 class="wide">Lo que nadie<br>había hecho</h2>
         <p>Récords vigentes de la categoría reina y del Mundial absoluto. La mayoría siguen en pie y no tienen dueño a la vista.</p>
       </div>
     </div>
