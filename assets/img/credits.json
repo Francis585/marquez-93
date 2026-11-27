@@ -1,0 +1,82 @@
+{
+ "lemans23": {
+  "w": 3072,
+  "h": 3845,
+  "lic": "CC BY 2.0",
+  "artist": "Box Repsol",
+  "desc": "Marc Márquez at the 2023 French motorcycle Grand Prix",
+  "date": "2023-05-13 10:46:11",
+  "page": "https://commons.wikimedia.org/wiki/File:Marc_Marquez_2023_Le_Mans_(cropped).jpg",
+  "bytes": 2970431
+ },
+ "austin14": {
+  "w": 5184,
+  "h": 3456,
+  "lic": "CC BY 2.0",
+  "artist": "Box Repsol",
+  "desc": "Marc Márquez, celebrating on the podium after winning the 2014 Grand Prix of the Americas.",
+  "date": "2014-04-13 22:00:08",
+  "page": "https://commons.wikimedia.org/wiki/File:Marc_M%C3%A1rquez_2014_Austin.jpg",
+  "bytes": 1444222
+ },
+ "mugello14": {
+  "w": 5184,
+  "h": 3456,
+  "lic": "CC BY 2.0",
+  "artist": "Box Repsol",
+  "desc": "Marc Márquez, celebrating with the team after winning the 2014 Italian Grand Prix.",
+  "date": "2014-06-01 16:48:34",
+  "page": "https://commons.wikimedia.org/wiki/File:Marc_M%C3%A1rquez_2014_Mugello.jpg",
+  "bytes": 1558697
+ },
+ "sachsen19": {
+  "w": 5472,
+  "h": 3648,
+  "lic": "CC BY 2.0",
+  "artist": "Box Repsol",
+  "desc": "Marc Márquez hugs his younger brother Álex Márquez at parc fermé after both won the 2019 German Grand Prix.",
+  "date": "2019-07-07 14:43",
+  "page": "https://commons.wikimedia.org/wiki/File:Marc_M%C3%A1rquez_and_%C3%81lex_M%C3%A1rquez_2019_Sachsenring.jpeg",
+  "bytes": 1591965
+ },
+ "moto2": {
+  "w": 4288,
+  "h": 2848,
+  "lic": "CC BY-SA 3.0",
+  "artist": "Alberto-g-rovi",
+  "desc": "motorland-2011 moto-2",
+  "date": "2013-12",
+  "page": "https://commons.wikimedia.org/wiki/File:Marc_marquez_moto2-2.JPG",
+  "bytes": 2306124
+ },
+ "casco": {
+  "w": 1200,
+  "h": 1600,
+  "lic": "CC BY-SA 4.0",
+  "artist": "Alejandro Bermúdez Cano",
+  "desc": "Casco de Marc Marquéz",
+  "date": "2016-11-19",
+  "page": "https://commons.wikimedia.org/wiki/File:Casco_de_Marc_M%C3%A1rquez.jpg",
+  "bytes": 281729
+ },
+ "gresini24": {
+  "w": 3870,
+  "h": 2580,
+  "lic": "CC BY-SA 4.0",
+  "artist": "Liauzh",
+  "desc": "Marc Márquez - GP of Malaysia 2024",
+  "date": "2024-11-01 15:08:56",
+  "page": "https://commons.wikimedia.org/wiki/File:MotoGP_2024_Malaysian_Grand_Prix_-_Gresini_Racing_-_Marc_M%C3%A1rquez.jpg",
+  "bytes": 859422
+ },
+ "aragon25": {
+  "w": 2048,
+  "h": 1366,
+  "lic": "Public domain",
+  "artist": "TeamEG00",
+  "desc": "Álex Márquez leading Marc Márquez during the 2025 Aragon motorcycle Grand Prix",
+  "date": "2025-06-13 10:31",
+  "page": "https://commons.wikimedia.org/wiki/File:%C3%81lex_M%C3%A1rquez_leading_Marc_M%C3%A1rquez_during_the_2025_Aragon_motorcycle_Grand_Prix.jpg",
+  "bytes": 897499
+ }
+}
